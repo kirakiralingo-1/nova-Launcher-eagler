@@ -1,3 +1,4 @@
+# サイトとして改造する際は、必ず私の名前をサイトに入れる必要があります！！！
 # EaglerHub
 
 > By mr blob - Credit to X-NOBER
